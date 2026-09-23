@@ -16,6 +16,9 @@
 ; v1.2 (09/2026) - Bugfix & timing update
 ;     - Fixed altNext not resetting between crafting sessions
 ;     - Randomized click hold delay (15-25ms) for both normal and Alt-clicks
+;
+; v1.3 (09/2026) - Bug fix
+;     - Pixel detection now works independent of monitor scaling
 ; ==============================================================================================
 ; HOTKEY OVERVIEW:
 ; F2       - Toggle Pixel Monitoring ON/OFF for manual crafting
