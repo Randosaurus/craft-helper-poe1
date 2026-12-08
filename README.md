@@ -1,4 +1,8 @@
-```
+<pre>
+; ==============================================================================================
+; INSTALLATION:
+;     - Download AutoHotkey 1.1
+;     - Download the <a href="https://github.com/Randosaurus/craft-helper-poe1/releases/latest/download/CraftHelper.v1.3.ahk">latest version</a> of the script
 ; ==============================================================================================
 ; VERSION LOG:
 ; v1.0 (11/2025) - Initial stable release
@@ -27,4 +31,4 @@
 ;
 ; Put item to craft inside currency tab
 ; ==============================================================================================
-```
+</pre>
